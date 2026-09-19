@@ -101,7 +101,7 @@ function Set_PaperNum_echarts() {
                     }
                 },
                 data: [
-                    0, 2, 3, 2, 3, 2,
+                    0, 2, 3, 1, 3, 3,
                 ]
             },
             {
@@ -125,7 +125,7 @@ function Set_PaperNum_echarts() {
                     }
                 },
                 data: [
-                    4, 2, 4, 2, 4, 2,
+                    4, 2, 4, 1, 4, 3,
                 ]
             },
             {
@@ -141,7 +141,7 @@ function Set_PaperNum_echarts() {
                     }
                 },
                 data: [
-                    4, 6, 10, 12, 16, 18, 
+                    4, 6, 10, 11, 15, 18, 
                 ]
             }
         ]
