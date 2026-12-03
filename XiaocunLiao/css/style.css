@@ -1330,6 +1330,11 @@ p.PersonalScholorLinkDownPic > a:hover{
 	margin-left: 0px;
   }
 
+.ProfessionalActivities_ul li:hover {
+    transform: scale(1.00); /* 大约 0.5px，但取决于整体 */
+	color: #0083b0;
+}
+
      /* 获奖 */
 .Awards_ul li::marker {
 	content: '🏆';
